@@ -87,7 +87,20 @@ export const books = [
         title: "Jane's All the World's Aircraft (1913)",
         author: "Fred T. Jane",
         summaryFile: "janes-all-the-worlds-aircraft.md"
+    },
+    {
+        id: 13,
+        slug: "my-life-and-work",
+        title: "My Life and Work",
+        author: "Henry Ford & Samuel Crowther",
+        summaryFile: "my-life-and-work"
+    },
+    {
+        id: 14,
+        slug: "andrew-carnegie",
+        title: "Autobiography of Andrew Carnegie",
+        author: "Andrew Carnegie",
+        summaryFile: "andrew-carnegie.md"
     }
-
 
 ]
