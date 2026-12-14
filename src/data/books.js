@@ -101,6 +101,13 @@ export const books = [
         title: "Autobiography of Andrew Carnegie",
         author: "Andrew Carnegie",
         summaryFile: "andrew-carnegie.md"
+    },
+    {
+        id: 15,
+        slug: "john davison rockefeller",
+        title: "Random Reminiscences of Men and Events",
+        author: "John D. Rockefeller",
+        summaryFile: "jhon-davison-rockefeller.md"
     }
 
 ]
