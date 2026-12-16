@@ -108,6 +108,13 @@ export const books = [
         title: "Random Reminiscences of Men and Events",
         author: "John D. Rockefeller",
         summaryFile: "jhon-davison-rockefeller.md"
+    },
+    {
+        id: 16,
+        slug: "benjamin franklin",
+        title: "The Autobiography of Benjamin Franklin",
+        author: "Benjamin Franklin",
+        summaryFile: "benjamin-franklin.md"
     }
 
 ]
